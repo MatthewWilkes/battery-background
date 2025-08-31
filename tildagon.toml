@@ -1,5 +1,5 @@
 [app]
-name = "Battery Backgroubn"
+name = "Battery Background"
 category = "Background"
 
 [entry]
@@ -20,4 +20,4 @@ description = "Draw the battery state as part of the standard background"
 # increased, we interpret this as a new version being released.
 #
 # Version number must be an integer!
-version = "1.0.0"
+version = "1.0.1"
