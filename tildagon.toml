@@ -1,0 +1,23 @@
+[app]
+name = "Battery Backgroubn"
+category = "Background"
+
+[entry]
+
+[metadata]
+author = "MatthewWilkes"
+
+# License of your app as an SPDX identifier: <https://spdx.org/licenses/>
+license = "LGPL-3.0-only"
+
+# URL to the repository of your app.
+url = "https://www.github.com/matthewwilkes/battery-background"
+
+# Description of your app.  Maximum 140 characters!
+description = "Draw the battery state as part of the standard background"
+
+# Version number of your app.  If you push a commit where this number is
+# increased, we interpret this as a new version being released.
+#
+# Version number must be an integer!
+version = "1.0.0"
